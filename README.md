@@ -130,6 +130,23 @@ Only 4 of 18 suppliers in that sample are verified factories, which is why `veri
 
 Comparing with Alibaba? The [Alibaba search scraper](https://github.com/Rel8ble/alibaba-product-scraper-python) returns similar rows for the same keyword.
 
+## More scrapers
+
+Related scrapers by the same author (pay per result, run on your own Apify account):
+
+- [Global Sources Supplier Scraper & API - China Manufacturers](https://apify.com/rel8ble/global-sources-supplier-scraper)
+- [Alibaba Scraper & API - Products, Prices, MOQ & Suppliers](https://apify.com/rel8ble/alibaba-product-search-scraper) ([Python/Node examples](https://github.com/Rel8ble/alibaba-product-scraper-python))
+- [Alibaba Wholesale Scraper - Ready to Ship, MOQ & Price Tiers](https://apify.com/rel8ble/alibaba-wholesale-scraper) ([Python/Node examples](https://github.com/Rel8ble/alibaba-wholesale-scraper-python))
+- [Alibaba Supplier Search Scraper - Verified Manufacturers](https://apify.com/rel8ble/alibaba-supplier-search-scraper) ([Python/Node examples](https://github.com/Rel8ble/alibaba-supplier-search-scraper-python))
+- [IndiaMART Scraper & API - Indian Suppliers, Phones, GST](https://apify.com/rel8ble/indiamart-scraper) ([Python/Node examples](https://github.com/Rel8ble/indiamart-scraper-python))
+- [DHgate Scraper & API - Wholesale Products, Prices, MOQ](https://apify.com/rel8ble/dhgate-scraper) ([Python/Node examples](https://github.com/Rel8ble/dhgate-scraper-python))
+- [HKTDC Sourcing Scraper & API - Hong Kong & China Suppliers](https://apify.com/rel8ble/hktdc-sourcing-scraper) ([Python/Node examples](https://github.com/Rel8ble/hktdc-sourcing-scraper-python))
+- [TradeKorea Scraper & API - Korean Suppliers, FOB Price, MOQ](https://apify.com/rel8ble/tradekorea-scraper) ([Python/Node examples](https://github.com/Rel8ble/tradekorea-scraper-python))
+- [Yiwugo Scraper & API - Yiwu Wholesale Products & Suppliers](https://apify.com/rel8ble/yiwugo-scraper) ([Python/Node examples](https://github.com/Rel8ble/yiwugo-scraper-python))
+- [ImportYeti Scraper - US Import Records & Bills of Lading API](https://apify.com/rel8ble/importyeti-scraper) ([Python/Node examples](https://github.com/Rel8ble/importyeti-scraper-python))
+
+All 160+ scrapers: [apify.com/rel8ble](https://apify.com/rel8ble) and the [rel8ble catalog](https://github.com/Rel8ble/rel8ble-scrapers-mcp).
+
 ## Links
 
 - Apify Store: https://apify.com/rel8ble/global-sources-scraper
