@@ -7,7 +7,7 @@ Search Global Sources (globalsources.com) from Python and get every product as a
 ## Quick start (Python)
 
 ```bash
-pip install apify-client
+pip install "apify-client>=3"
 ```
 
 ```python
@@ -23,7 +23,7 @@ run = client.actor("rel8ble/global-sources-scraper").call(run_input={
     "maxPrice": 20,
 })
 
-for p in client.dataset(run["defaultDatasetId"]).iterate_items():
+for p in client.dataset(run.default_dataset_id).iterate_items():
     print(p["priceText"], "| MOQ", p["moq"], p["moqUnit"], "|", p["supplierName"], f"P{p['supplierLevel']}", p["supplierLocation"])
 ```
 

@@ -25,7 +25,7 @@ run = client.actor("rel8ble/global-sources-scraper").call(run_input={
     "maxMoq": ORDER_QTY,      # filtered by Global Sources itself, so dropped products are not charged
     "includeAds": False,
 })
-products = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+products = list(client.dataset(run.default_dataset_id).iterate_items())
 
 FIELDS = ["title", "priceMin", "priceMax", "moq", "moqUnit", "leadTimeDays", "fobPort",
           "supplierName", "supplierLocation", "supplierLevel", "supplierYearsOnGlobalSources",
