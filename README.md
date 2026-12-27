@@ -2,7 +2,7 @@
 
 Search Global Sources (globalsources.com) from Python and get every product as a JSON row: FOB price range, MOQ, lead time, FOB port, category, and the supplier behind it with its P1-P6 star ranking, years on Global Sources, business types, verified-manufacturer badge and trade-show history. Filter by supplier country, verified factories, ranking, certificates, OEM and price before anything is saved. No browser, no Global Sources account, no API key from Global Sources.
 
-> I built this actor; it's a paid tool on Apify ($1.50 per 1,000 products, with Apify's free trial credit). Store page: https://apify.com/rel8ble/global-sources-scraper
+> I built this actor; it's a paid tool on Apify ($2.70 per 1,000 products, with Apify's free trial credit). Store page: https://apify.com/rel8ble/global-sources-scraper
 
 ## Quick start (Python)
 
@@ -121,7 +121,7 @@ Only 4 of 18 suppliers in that sample are verified factories, which is why `veri
 
 ## Pricing and limits
 
-- $1.50 per 1,000 products, no start fee. Products removed by your filters, duplicates and failed requests are not charged.
+- $2.70 per 1,000 products, no start fee. Products removed by your filters, duplicates and failed requests are not charged.
 - Search results only: full spec sheets and per-quantity price tiers are on product pages, which this version does not open.
 - Certificates are rarely printed on search cards, so the certificate fields in rows are often empty; the certificate filters still work because Global Sources applies them itself.
 - Prices are FOB list prices from the search card; about 5% of suppliers hide prices (`priceMin: null`).
